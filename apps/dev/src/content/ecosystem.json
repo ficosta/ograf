@@ -363,6 +363,12 @@
         "url": "https://github.com/NovaireGroup/sticker-graphics-free",
         "type": "oss",
         "stars": "0"
+      },
+      {
+        "name": "OGraf Free Pack for DaVinci Resolve",
+        "desc": "16 free OGraf graphics for DaVinci Resolve 21.1.1 and later: lower thirds, animated backgrounds, a gaming stats overlay and an AI orb spinner. Built for non-real-time use. MIT.",
+        "url": "https://github.com/native-newmedia/ograf-free-pack",
+        "type": "oss"
       }
     ]
   },
